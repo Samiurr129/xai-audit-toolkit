@@ -1,0 +1,503 @@
+{
+  "dataset": {
+    "name": "Statlog (German Credit Data)",
+    "source": "UCI Machine Learning Repository",
+    "url": "https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data",
+    "n_rows": 1000,
+    "bad_credit_rate": 0.3,
+    "n_train": 750,
+    "n_test": 250,
+    "seed": 42
+  },
+  "model_selection_cv_roc_auc": {
+    "Logistic regression": {
+      "mean": 0.7600846560846561,
+      "std": 0.022632879832603967
+    },
+    "Random forest": {
+      "mean": 0.7867936507936507,
+      "std": 0.011458788194244042
+    },
+    "Histogram gradient boosting": {
+      "mean": 0.767957671957672,
+      "std": 0.031152001347083114
+    }
+  },
+  "selected_model": "Random forest",
+  "test_metrics": {
+    "n": 250,
+    "bad_rate": 0.3,
+    "roc_auc": 0.7951238095238096,
+    "accuracy": 0.744,
+    "precision_bad": 0.6341463414634146,
+    "recall_bad": 0.3466666666666667,
+    "f1_bad": 0.4482758620689655,
+    "brier_score": 0.16526545744595988,
+    "approval_rate": 0.836,
+    "confusion_matrix": {
+      "tn": 160,
+      "fp": 15,
+      "fn": 49,
+      "tp": 26
+    },
+    "cost_per_applicant": 1.04,
+    "threshold": 0.5
+  },
+  "permutation_importance": [
+    {
+      "feature": "checking_account_status",
+      "importance_mean": 0.131032380952381,
+      "importance_std": 0.017862395265636946
+    },
+    {
+      "feature": "duration_months",
+      "importance_mean": 0.021424761904761967,
+      "importance_std": 0.008291386345379409
+    },
+    {
+      "feature": "credit_history",
+      "importance_mean": 0.0168761904761905,
+      "importance_std": 0.005436205158988404
+    },
+    {
+      "feature": "credit_amount",
+      "importance_mean": 0.014613333333333357,
+      "importance_std": 0.004163765956291887
+    },
+    {
+      "feature": "age_years",
+      "importance_mean": 0.010026666666666684,
+      "importance_std": 0.003224432801815548
+    },
+    {
+      "feature": "savings_account",
+      "importance_mean": 0.009691428571428563,
+      "importance_std": 0.009332932158530718
+    },
+    {
+      "feature": "other_debtors",
+      "importance_mean": 0.006643809523809563,
+      "importance_std": 0.0019004293583376824
+    },
+    {
+      "feature": "purpose",
+      "importance_mean": 0.005775238095238144,
+      "importance_std": 0.004276424216753149
+    },
+    {
+      "feature": "other_instalment_plans",
+      "importance_mean": 0.005120000000000069,
+      "importance_std": 0.008265862589817352
+    },
+    {
+      "feature": "telephone",
+      "importance_mean": 0.00460952380952383,
+      "importance_std": 0.001150072461485244
+    },
+    {
+      "feature": "property",
+      "importance_mean": 0.00438095238095243,
+      "importance_std": 0.004280962445032928
+    },
+    {
+      "feature": "job",
+      "importance_mean": 0.0034971428571428874,
+      "importance_std": 0.0019875202476185637
+    },
+    {
+      "feature": "residence_since_years",
+      "importance_mean": 0.001607619047619102,
+      "importance_std": 0.0020078611943966213
+    },
+    {
+      "feature": "housing",
+      "importance_mean": 0.0015619047619047977,
+      "importance_std": 0.0035021522375225933
+    },
+    {
+      "feature": "instalment_rate_pct",
+      "importance_mean": 0.001531428571428617,
+      "importance_std": 0.0030704761904761595
+    },
+    {
+      "feature": "existing_credits_at_bank",
+      "importance_mean": 0.0009295238095238356,
+      "importance_std": 0.0016757748402433856
+    },
+    {
+      "feature": "dependants",
+      "importance_mean": -0.0011276190476189885,
+      "importance_std": 0.0009593951231205751
+    },
+    {
+      "feature": "employment_since",
+      "importance_mean": -0.0016152380952380585,
+      "importance_std": 0.0023981973577863547
+    }
+  ],
+  "partial_dependence": {
+    "duration_months": {
+      "grid": [
+        6.0,
+        8.532631578947363,
+        11.065263157894726,
+        13.597894736842088,
+        16.130526315789453,
+        18.663157894736813,
+        21.195789473684176,
+        23.72842105263154,
+        26.261052631578902,
+        28.793684210526266,
+        31.32631578947363,
+        33.85894736842099,
+        36.39157894736835,
+        38.92421052631572,
+        41.45684210526308,
+        43.989473684210445,
+        46.522105263157805,
+        49.054736842105164,
+        51.58736842105253,
+        54.11999999999989
+      ],
+      "average_probability": [
+        0.2483759948442563,
+        0.25531036487602377,
+        0.26463553419314584,
+        0.27989524539991023,
+        0.29764861200939685,
+        0.32092169119598235,
+        0.3258942459163526,
+        0.33278992649706757,
+        0.3335612221426844,
+        0.33988696033060795,
+        0.3424838244340226,
+        0.34791561890781775,
+        0.3546048570558698,
+        0.35537794943781703,
+        0.35625478004113437,
+        0.3575813151352885,
+        0.36169556593764696,
+        0.36484692257262896,
+        0.36516006005279583,
+        0.36516006005279583
+      ]
+    },
+    "credit_amount": {
+      "grid": [
+        608.62,
+        1301.4284210526307,
+        1994.2368421052615,
+        2687.045263157892,
+        3379.8536842105227,
+        4072.6621052631535,
+        4765.470526315784,
+        5458.278947368415,
+        6151.0873684210455,
+        6843.895789473676,
+        7536.704210526307,
+        8229.512631578938,
+        8922.321052631569,
+        9615.1294736842,
+        10307.937894736831,
+        11000.746315789462,
+        11693.554736842092,
+        12386.363157894722,
+        13079.171578947353,
+        13771.979999999985
+      ],
+      "average_probability": [
+        0.3125019416997155,
+        0.3008903324469262,
+        0.2929411331019685,
+        0.29079627168218325,
+        0.2932969270649714,
+        0.30924759896209547,
+        0.3155341387785853,
+        0.3119904794800493,
+        0.31617213214583195,
+        0.3225569647221293,
+        0.32461927449516237,
+        0.34177815780595083,
+        0.34616227611921346,
+        0.35411294181404085,
+        0.36094700747971376,
+        0.37965462737695965,
+        0.4004191917506933,
+        0.4029832368517821,
+        0.4053351495733056,
+        0.4053351495733056
+      ]
+    },
+    "age_years": {
+      "grid": [
+        20.98,
+        23.454736842105262,
+        25.929473684210528,
+        28.40421052631579,
+        30.878947368421052,
+        33.35368421052631,
+        35.828421052631576,
+        38.30315789473684,
+        40.7778947368421,
+        43.252631578947366,
+        45.72736842105263,
+        48.20210526315789,
+        50.676842105263155,
+        53.15157894736842,
+        55.62631578947368,
+        58.10105263157894,
+        60.57578947368421,
+        63.05052631578947,
+        65.52526315789473,
+        68.0
+      ],
+      "average_probability": [
+        0.3270216712991192,
+        0.3257943659507698,
+        0.3166286569187405,
+        0.3129382384095808,
+        0.30674927466525115,
+        0.30733854084647017,
+        0.29513633434719105,
+        0.2938684670857123,
+        0.2951086120512758,
+        0.29697899923879023,
+        0.2981533490570601,
+        0.29617217245307464,
+        0.2971087081118603,
+        0.3010427250633252,
+        0.3031413245223028,
+        0.3059986557128799,
+        0.30608867519339933,
+        0.3044824668893195,
+        0.30536817396002663,
+        0.30536817396002663
+      ]
+    }
+  },
+  "local_explanations": {
+    "highest_risk": {
+      "actual_bad_credit": 1,
+      "case_probability_bad": 0.687726952231261,
+      "surrogate_fidelity_r2": 0.9284911867195154,
+      "contributions": [
+        {
+          "feature": "checking_account_status",
+          "contribution": 0.04719945211389727,
+          "case_value": "checking below 0 DM"
+        },
+        {
+          "feature": "duration_months",
+          "contribution": 0.028396107986130147,
+          "case_value": "48"
+        },
+        {
+          "feature": "credit_history",
+          "contribution": 0.024814839782618465,
+          "case_value": "no credits or all paid duly"
+        },
+        {
+          "feature": "property",
+          "contribution": 0.019941774454949435,
+          "case_value": "no property or unknown"
+        },
+        {
+          "feature": "savings_account",
+          "contribution": 0.017712458132458763,
+          "case_value": "savings below 100 DM"
+        },
+        {
+          "feature": "housing",
+          "contribution": 0.00741951493173955,
+          "case_value": "free housing"
+        },
+        {
+          "feature": "credit_amount",
+          "contribution": 0.005394992521462312,
+          "case_value": "7119"
+        },
+        {
+          "feature": "purpose",
+          "contribution": -0.0032841519823080386,
+          "case_value": "furniture or equipment"
+        }
+      ]
+    },
+    "lowest_risk": {
+      "actual_bad_credit": 0,
+      "case_probability_bad": 0.030712017258532915,
+      "surrogate_fidelity_r2": 0.9175416362031596,
+      "contributions": [
+        {
+          "feature": "checking_account_status",
+          "contribution": -0.053615318623221345,
+          "case_value": "no checking account"
+        },
+        {
+          "feature": "credit_history",
+          "contribution": -0.01842438518155687,
+          "case_value": "critical account or other credits"
+        },
+        {
+          "feature": "other_instalment_plans",
+          "contribution": -0.008570269467057355,
+          "case_value": "no other instalment plan"
+        },
+        {
+          "feature": "credit_amount",
+          "contribution": -0.006842823401196679,
+          "case_value": "1829"
+        },
+        {
+          "feature": "purpose",
+          "contribution": -0.006554528440132413,
+          "case_value": "radio or television"
+        },
+        {
+          "feature": "duration_months",
+          "contribution": -0.006174117425272948,
+          "case_value": "15"
+        },
+        {
+          "feature": "housing",
+          "contribution": -0.005231052523133535,
+          "case_value": "own"
+        },
+        {
+          "feature": "age_years",
+          "contribution": -0.0051231851961953895,
+          "case_value": "46"
+        }
+      ]
+    },
+    "borderline": {
+      "actual_bad_credit": 1,
+      "case_probability_bad": 0.49681353743446466,
+      "surrogate_fidelity_r2": 0.9026671868925901,
+      "contributions": [
+        {
+          "feature": "duration_months",
+          "contribution": 0.018927287669644938,
+          "case_value": "36"
+        },
+        {
+          "feature": "checking_account_status",
+          "contribution": 0.01705462897021713,
+          "case_value": "checking 0 to 200 DM"
+        },
+        {
+          "feature": "savings_account",
+          "contribution": 0.015095576295284095,
+          "case_value": "savings below 100 DM"
+        },
+        {
+          "feature": "employment_since",
+          "contribution": 0.014277240958391547,
+          "case_value": "employed under 1 year"
+        },
+        {
+          "feature": "instalment_rate_pct",
+          "contribution": -0.013627521202927545,
+          "case_value": "1"
+        },
+        {
+          "feature": "credit_amount",
+          "contribution": 0.013390684266182624,
+          "case_value": "9398"
+        },
+        {
+          "feature": "purpose",
+          "contribution": -0.013080703122378625,
+          "case_value": "car (used)"
+        },
+        {
+          "feature": "housing",
+          "contribution": 0.010544430382931794,
+          "case_value": "rent"
+        }
+      ]
+    }
+  },
+  "explanation_stability": {
+    "n_bootstraps": 12,
+    "mean_spearman_rank_correlation": 0.7779497764017886,
+    "min_spearman_rank_correlation": 0.6491228070175438,
+    "top5_frequency": {
+      "duration_months": 0.8333333333333334,
+      "credit_amount": 0.75,
+      "instalment_rate_pct": 0.08333333333333333,
+      "age_years": 0.3333333333333333,
+      "checking_account_status": 1.0,
+      "credit_history": 0.6666666666666666,
+      "purpose": 0.16666666666666666,
+      "savings_account": 0.6666666666666666,
+      "other_debtors": 0.08333333333333333,
+      "other_instalment_plans": 0.4166666666666667
+    }
+  },
+  "prediction_perturbation": {
+    "mean_abs_probability_change": 0.004741876396686833,
+    "max_abs_probability_change": 0.0621508468434081,
+    "decision_flip_rate_at_0_5": 0.008
+  },
+  "fairness": {
+    "sex": {
+      "table": [
+        {
+          "group": "female",
+          "n": 78,
+          "actual_bad_rate": 0.34615384615384615,
+          "approval_rate": 0.8333333333333334,
+          "true_positive_rate_bad": 0.3333333333333333,
+          "false_positive_rate_bad": 0.0784313725490196,
+          "roc_auc": 0.7581699346405228,
+          "mean_probability_bad": 0.3213197715199952
+        },
+        {
+          "group": "male",
+          "n": 172,
+          "actual_bad_rate": 0.27906976744186046,
+          "approval_rate": 0.8372093023255814,
+          "true_positive_rate_bad": 0.3541666666666667,
+          "false_positive_rate_bad": 0.08870967741935484,
+          "roc_auc": 0.8111559139784946,
+          "mean_probability_bad": 0.29817766386731964
+        }
+      ],
+      "gaps": {
+        "approval_rate_gap": 0.003875968992248069,
+        "true_positive_rate_gap": 0.02083333333333337,
+        "false_positive_rate_gap": 0.010278304870335236
+      }
+    },
+    "age": {
+      "table": [
+        {
+          "group": "age 24 or under",
+          "n": 48,
+          "actual_bad_rate": 0.5208333333333334,
+          "approval_rate": 0.8333333333333334,
+          "true_positive_rate_bad": 0.28,
+          "false_positive_rate_bad": 0.043478260869565216,
+          "roc_auc": 0.7408695652173913,
+          "mean_probability_bad": 0.3583837500889437
+        },
+        {
+          "group": "age 25 or over",
+          "n": 202,
+          "actual_bad_rate": 0.24752475247524752,
+          "approval_rate": 0.8366336633663366,
+          "true_positive_rate_bad": 0.38,
+          "false_positive_rate_bad": 0.09210526315789473,
+          "roc_auc": 0.8048684210526316,
+          "mean_probability_bad": 0.2928073285122243
+        }
+      ],
+      "gaps": {
+        "approval_rate_gap": 0.0033003300330032292,
+        "true_positive_rate_gap": 0.09999999999999998,
+        "false_positive_rate_gap": 0.048627002288329516
+      }
+    }
+  }
+}
